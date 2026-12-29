@@ -1,3 +1,50 @@
+# ItemRack_Forever for WoW Forever
+
+Equipment sets, quick-swap buttons, auto queues and events. For the WoW Forever client (Interface 16001).
+
+Includes a list of custom mounts, which does nothing where those don't exist.
+
+## Where it comes from
+
+| | |
+|---|---|
+| Fork of | https://github.com/EfkaBz/ItemRack-Forever |
+| Started from | commit [`9090d81f88`](https://github.com/EfkaBz/ItemRack-Forever/commit/9090d81f885d05f11649a9b9973a2a72bc9e3fb8), version 1.1.4 |
+| This version | 1.1.4-mod.1 |
+| Authors | Daeler, based on ItemRack by Gello, Rottenbeer and contributors |
+| Licence | GPL-3.0, see `LICENSE` |
+
+This isn't the authors' version. Please report problems with it here, not to them.
+
+## What we changed
+
+- Sets from the 1.12 ItemRack work: they only hold item and enchant, so the copy with the same enchant is used.
+- Mounts that are ordinary buffs count as mounted.
+- The 1.12 script triggers for a used item and a finished cooldown are back.
+- An event with a set that has a missing item takes that set off again. The missing item is named once, not at each mounting.
+- Key bindings are left alone while no set has a key.
+- Item information comes from the modern functions first, because some clients also have old ones that answer differently.
+- Tooltips wait half a second.
+
+More in [CHANGELOG.md](CHANGELOG.md). [Every changed line](https://github.com/daev-code/ItemRack-Forever/compare/9090d81f88...main).
+
+## Install
+
+Download the repo and copy the `ItemRack_Forever` folder inside it to `Interface\AddOns`. Replace the original version if you have it: both use the same folder and settings.
+
+## Tests
+
+Offline, against a simulated game. They need Python with `lupa` and nothing else.
+
+    python -I tests/all.py
+
+`tests/client_names.txt` lists the client's functions and events. Add a name there if a test says it's unknown but the
+client has it.
+
+---
+
+The original readme:
+
 <p align="center">
   <img src="icon.png" alt="ItemRack Forever" width="160">
 </p>
