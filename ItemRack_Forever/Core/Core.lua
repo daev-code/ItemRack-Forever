@@ -14,11 +14,12 @@ local _
 
 -- API: WoW Forever keeps most item calls in C_Item / C_Container ----------------
 local C_Item, C_Container = C_Item, C_Container
-local GetItemInfo = _G.GetItemInfo or (C_Item and C_Item.GetItemInfo)
-local GetItemCount = _G.GetItemCount or (C_Item and C_Item.GetItemCount)
-local IsEquippableItem = _G.IsEquippableItem or (C_Item and C_Item.IsEquippableItem)
-local GetItemFamily = _G.GetItemFamily or (C_Item and C_Item.GetItemFamily)
-local GetAddOnMetadata = _G.GetAddOnMetadata or (C_AddOns and C_AddOns.GetAddOnMetadata)
+-- Local change: the C_ functions first. This client also has globals that answer the way 1.12 did.
+local GetItemInfo = (C_Item and C_Item.GetItemInfo) or _G.GetItemInfo
+local GetItemCount = (C_Item and C_Item.GetItemCount) or _G.GetItemCount
+local IsEquippableItem = (C_Item and C_Item.IsEquippableItem) or _G.IsEquippableItem
+local GetItemFamily = (C_Item and C_Item.GetItemFamily) or _G.GetItemFamily
+local GetAddOnMetadata = (C_AddOns and C_AddOns.GetAddOnMetadata) or _G.GetAddOnMetadata
 
 local GetContainerNumSlots, GetContainerItemLink, GetContainerItemCooldown, GetContainerItemInfo, GetItemCooldown, PickupContainerItem, ContainerIDToInventoryID
 if C_Container then
@@ -45,9 +46,9 @@ ns.API = {
   GetContainerNumSlots = GetContainerNumSlots, GetContainerItemLink = GetContainerItemLink,
   GetContainerItemCooldown = GetContainerItemCooldown, GetContainerItemInfo = GetContainerItemInfo,
   PickupContainerItem = PickupContainerItem,
-  GetItemSpell = _G.GetItemSpell or (C_Item and C_Item.GetItemSpell),
-  IsEquippedItem = _G.IsEquippedItem or (C_Item and C_Item.IsEquippedItem),
-  GetItemQualityColor = _G.GetItemQualityColor or (C_Item and C_Item.GetItemQualityColor),
+  GetItemSpell = (C_Item and C_Item.GetItemSpell) or _G.GetItemSpell,
+  IsEquippedItem = (C_Item and C_Item.IsEquippedItem) or _G.IsEquippedItem,
+  GetItemQualityColor = (C_Item and C_Item.GetItemQualityColor) or _G.GetItemQualityColor,
 }
 
 local wowtoc = select(4, GetBuildInfo())

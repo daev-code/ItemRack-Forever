@@ -1,0 +1,3 @@
+-- Local addition (see Core/Extras.lua): wraps the tooltip functions once every file is loaded.
+local _, ns = ...
+ns.DelayTooltips()

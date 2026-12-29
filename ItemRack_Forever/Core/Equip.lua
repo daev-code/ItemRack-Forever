@@ -139,8 +139,8 @@ function ItemRack.EquipSet(setname)
     end
   end
   if unqueued then ItemRack.UpdateCombatQueue() end
-  if not isRetry then ItemRack.Print(couldntFind) end
-  ItemRack.MissingTold[setname] = couldntFind and true or nil
+  if not isRetry and couldntFind ~= ItemRack.MissingTold[setname] then ItemRack.Print(couldntFind) end -- (Extras: once, not at each mounting)
+  ItemRack.MissingTold[setname] = couldntFind -- (Extras: the text)
 
   -- the set to show as the current one once the combat queue is through
   if ItemRack.InCombat() or ItemRack.IsPlayerReallyDead() then

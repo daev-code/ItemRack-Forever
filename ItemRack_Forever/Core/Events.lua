@@ -344,7 +344,7 @@ function ItemRack.ProcessStanceEvent()
       if stance and setname then
         if stance == current and needsEquip(setname) then
           table.insert(toEquip, setname)
-        elseif stance ~= current and ev.Unequip and willBeOn(setname) then
+        elseif stance ~= current and ev.Unequip and (willBeOn(setname) or ItemRack.OnExceptMissing(setname)) then -- (Extras)
           table.insert(toUnequip, setname)
         end
       end
@@ -376,7 +376,7 @@ function ItemRack.ProcessZoneEvent()
       local inZone = zoneListed(zones, zone) or zoneListed(zones, subzone) or (ev.AnyPVP and inPVP())
       if inZone and needsEquip(setname) then
         table.insert(toEquip, setname)
-      elseif not inZone and ev.Unequip and willBeOn(setname) then
+      elseif not inZone and ev.Unequip and (willBeOn(setname) or ItemRack.OnExceptMissing(setname)) then -- (Extras)
         table.insert(toUnequip, setname)
       end
     end
@@ -416,7 +416,7 @@ function ItemRack.ProcessBuffEvent()
       elseif setname then
         if buff and needsEquip(setname) then
           table.insert(toEquip, setname)
-        elseif not buff and ev.Unequip and willBeOn(setname) then
+        elseif not buff and ev.Unequip and (willBeOn(setname) or ItemRack.OnExceptMissing(setname)) then -- (Extras)
           table.insert(toUnequip, setname)
         end
       end

@@ -4,6 +4,7 @@
 ## Notes-frFR: Ensembles d'équipement, boutons d'échange rapide, files automatiques et événements, pour WoW Forever
 ## Author: Daeler (based on ItemRack by Gello, Rottenbeer and contributors)
 ## Version: 1.1.4
+## X-Local-Changes: Core/MountSpells.lua, Core/Extras.lua, UI/Tooltips.lua and lines marked "Extras" in Core/Events.lua and Core/Equip.lua
 ## IconTexture: Interface\AddOns\ItemRack_Forever\Media\icon
 ## X-Category: Inventory
 ## Category: Daeler Addons
@@ -27,6 +28,8 @@ Core\Core.lua
 Core\Equip.lua
 Core\Queue.lua
 Core\Events.lua
+Core\MountSpells.lua
+Core\Extras.lua
 Core\Baganator.lua
 Core\Version.lua
 
@@ -36,3 +39,4 @@ UI\Menu.lua
 UI\Minimap.lua
 UI\Options.lua
 UI\Share.lua
+UI\Tooltips.lua
