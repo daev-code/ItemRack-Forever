@@ -10,7 +10,6 @@ Includes a list of custom mounts, which does nothing where those don't exist.
 |---|---|
 | Fork of | https://github.com/EfkaBz/ItemRack-Forever |
 | Started from | commit [`9090d81f88`](https://github.com/EfkaBz/ItemRack-Forever/commit/9090d81f885d05f11649a9b9973a2a72bc9e3fb8), version 1.1.4 |
-| This version | 1.1.4-mod.1 |
 | Authors | Daeler, based on ItemRack by Gello, Rottenbeer and contributors |
 | Licence | GPL-3.0, see `LICENSE` |
 
