@@ -13,7 +13,8 @@ Includes a list of custom mounts, which does nothing where those don't exist.
 | Authors | Daeler, based on ItemRack by Gello, Rottenbeer and contributors |
 | Licence | GPL-3.0, see `LICENSE` |
 
-This isn't the authors' version. Please report problems with it here, not to them.
+This isn't the authors' version but, at least for now, a quick fix of it. If you want to contribute, please consider
+the original first: see [CONTRIBUTING.md](CONTRIBUTING.md). Problems with our changes belong here, not with the authors.
 
 ## What we changed
 
