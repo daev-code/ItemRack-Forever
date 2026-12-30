@@ -1,6 +1,6 @@
 # ItemRack_Forever for WoW Forever
 
-Equipment sets, quick-swap buttons, auto queues and events. For the WoW Forever client (Interface 16001).
+Equipment sets, quick-swap buttons, auto queues and events. For the WoW Forever client (Interface 16001). Not tested on Blizzard's servers.
 
 Includes a list of custom mounts, which does nothing where those don't exist.
 
